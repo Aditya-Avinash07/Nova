@@ -1,10 +1,13 @@
 {
-  "name": "nova",
+  "name": "synthra-site",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Synthra — AI agency landing page with a real-time 3D-extruded logo.",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "logo": "node tools/gen-logo.mjs",
+    "fonts": "node tools/fetch-fonts.mjs"
   },
   "repository": {
     "type": "git",
@@ -18,6 +21,17 @@
   },
   "homepage": "https://github.com/Aditya-Avinash07/Nova#readme",
   "dependencies": {
-    "3dsvg": "^0.2.1"
-  }
+    "@react-three/drei": "^10.7.8",
+    "@react-three/fiber": "^9.7.0",
+    "3dsvg": "^0.2.1",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "three": "^0.185.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.5",
+    "vite": "^8.2.0"
+  },
+  "private": true,
+  "type": "module"
 }
